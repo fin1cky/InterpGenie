@@ -167,6 +167,36 @@ class Denoiser(nn.Module):
 					[B, N, 3] Predicted noise vector.
 		"""
 
+		return {
+			'z': self._run_denoising_stack(ts, timesteps, features)['z'],
+		}
+
+	def extract_representations(self, ts, timesteps, features):
+		"""
+		Run the denoiser and return the internal representations used for
+		interpretability probes. This method is non-breaking: forward() keeps
+		returning only the predicted noise dictionary used by training/sampling.
+
+		Returns:
+			A dictionary containing:
+				single_initial:
+					[B, N, c_s] output of the single feature network.
+				pair_pre_transform:
+					[B, N, N, c_p] output of the pair feature network.
+				pair_post_transform:
+					[B, N, N, c_p] output after pair transform layers.
+				single_final:
+					[B, N, c_s] final single representation from StructureNet.
+				z:
+					[B, N, 3] predicted noise vector.
+		"""
+		return self._run_denoising_stack(ts, timesteps, features)
+
+	def _run_denoising_stack(self, ts, timesteps, features):
+		"""
+		Shared implementation for forward() and extract_representations().
+		"""
+
 		# Initialize
 		trans = ts.trans
 
@@ -174,15 +204,21 @@ class Denoiser(nn.Module):
 		ts = ts.scale_translation(self.rescale)
 
 		# Predict
-		s = self.single_feature_net(ts, timesteps, features)
-		p = self.pair_feature_net(s, ts, timesteps, features)
+		s_initial = self.single_feature_net(ts, timesteps, features)
+		p_pre = self.pair_feature_net(s_initial, ts, timesteps, features)
 		if self.pair_transform_net is not None:
-			p = self.pair_transform_net(p, features)
-		states, ts = self.structure_net(s, p, ts, features)
+			p_post = self.pair_transform_net(p_pre, features)
+		else:
+			p_post = p_pre
+		states, ts = self.structure_net(s_initial, p_post, ts, features)
 
 		# Descale
 		ts = ts.scale_translation(1./self.rescale)
 
 		return {
+			'single_initial': s_initial,
+			'pair_pre_transform': p_pre,
+			'pair_post_transform': p_post,
+			'single_final': states[-1],
 			'z': trans - ts.trans,
 		}

@@ -382,6 +382,7 @@ def parse_pdb(filepath):
 	def _handle(file):
 		seqs, coords = [], []
 		current_chain = None
+		seen_residues = set()
 		for line in file:
 			if line.startswith('ATOM') and line[13:15].strip() == 'CA':
 				
@@ -390,6 +391,10 @@ def parse_pdb(filepath):
 				restype_1 = RESTYPE_3_TO_1[restype_3]
 				restype_order = RESTYPE_ORDER[restype_1]
 				chain = line[21]
+				residue_key = (chain, line[22:26], line[26])
+				if residue_key in seen_residues:
+					continue
+				seen_residues.add(residue_key)
 				x = float(line[30:38])
 				y = float(line[38:46])
 				z = float(line[46:54])

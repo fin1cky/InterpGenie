@@ -1,0 +1,40 @@
+{
+  "status": "success",
+  "selected_window_k": 3,
+  "repr_roots": [
+    "<base_representation_archive>/outputs/interp/representations",
+    "<dense_representations_root>/*/representations"
+  ],
+  "single_metric_paths": [
+    "handoff_outputs/probes_ss/metrics.csv",
+    "colab_probe_outputs/probes_ss_dense/metrics.csv"
+  ],
+  "timesteps": [
+    1000,
+    975,
+    950,
+    925,
+    900,
+    875,
+    850,
+    825,
+    800,
+    600,
+    400,
+    200,
+    100,
+    50,
+    25,
+    10,
+    1
+  ],
+  "validation_attempts": [
+    {
+      "k": 3,
+      "val_macro_f1_t400": 0.7860746563089678,
+      "test_macro_f1_t400": 0.8068973030693055,
+      "passed": true
+    }
+  ],
+  "duplicate_repr_keys": {}
+}

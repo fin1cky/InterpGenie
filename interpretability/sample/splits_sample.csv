@@ -1,0 +1,10 @@
+protein_id,split,ss_class,length
+11yo_E,test,all-alpha,82
+1a1o_B,test,all-beta,99
+13si_A,test,alpha-beta,75
+11yo_H,train,all-alpha,65
+1a1m_B,train,all-beta,99
+13sb_A,train,alpha-beta,76
+1a19_A,val,all-alpha,89
+1a94_A,val,all-beta,99
+13sk_A,val,alpha-beta,69

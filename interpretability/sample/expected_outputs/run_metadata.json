@@ -1,0 +1,14 @@
+{
+  "contact_timesteps_found": [
+    1000,
+    800
+  ],
+  "ss_timesteps_found": [
+    1000,
+    800
+  ],
+  "repr_roots_used": [
+    "interpretability/sample/representations"
+  ],
+  "n_test_proteins": 3
+}

@@ -1,0 +1,11 @@
+1b27_D	1b27_D: DSSP label length 89 != coords length 90
+1b2s_D	1b2s_D: DSSP label length 89 != coords length 90
+1b6q_A	1b6q_A: DSSP label length 55 != coords length 56
+1bte_A	1bte_A: DSSP label length 91 != coords length 92
+1c53_A	1c53_A: DSSP label length 0 != coords length 79
+1cka_A	1cka_A: DSSP label length 56 != coords length 57
+1ckb_A	1ckb_A: DSSP label length 56 != coords length 57
+1cpb_A	1cpb_A: DSSP label length 0 != coords length 82
+1csk_A	1csk_A: DSSP label length 57 != coords length 58
+1fl7_A	1fl7_A: DSSP label length 85 != coords length 86
+1fzg_A	1fzg_A: DSSP label length 66 != coords length 67

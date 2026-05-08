@@ -1,0 +1,16 @@
+Per-protein full inference summary
+
+Test proteins: 75
+Available contact timesteps: [1000, 975, 950, 925, 900, 875, 850, 825, 800, 600, 400, 200, 100, 50, 25, 10, 1]
+Available SS timesteps: [1000, 975, 950, 925, 900, 875, 850, 825, 800, 600, 400, 200, 100, 50, 25, 10, 1]
+Duplicate representation keys resolved by first match: 0
+
+Median contact t-half: 883.154
+Median SS t-half: 932.361
+Median difference (SS - contact): 49.829
+Proteins where SS leads (SS_thalf > contact_thalf): 66
+Proteins where contacts lead (contact_thalf > SS_thalf): 9
+
+Spearman(contact_thalf, length): rho=0.2031, p=0.08059
+Spearman(contact_thalf, contact_density=n_contacts/length): rho=0.5675, p=1.102e-07
+Spearman(contact_thalf, ss_class code [all-alpha=0, alpha-beta=1, all-beta=2]): rho=0.6864, p=1.063e-11

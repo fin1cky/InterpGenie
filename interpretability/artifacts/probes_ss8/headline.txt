@@ -1,0 +1,4 @@
+3-class pooled drop (t=400 -> t=10): 0.122678
+8-class pooled drop (t=400 -> t=10): 0.163598
+8-class / 3-class drop ratio: 1.333554
+Pearson correlation of per-protein drops: 0.106735

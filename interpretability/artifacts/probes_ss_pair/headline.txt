@@ -1,0 +1,7 @@
+Selected window K: 3
+t=400 test macro-F1: single_final=0.823238 pair_local=0.806897 gap_pair_minus_single=-0.016341
+t=10 test macro-F1: single_final=0.700560 pair_local=0.780653 gap_pair_minus_single=0.080093
+Late-window pair-local trend (400 -> 10): flat (delta=-0.026244)
+Late-window single-final trend (400 -> 10): delta=-0.122678
+Late-window curve correlation: 0.654761
+Verdict: Always redundant

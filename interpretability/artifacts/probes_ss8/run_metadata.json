@@ -1,0 +1,20 @@
+{
+  "dssp_cmd": "/opt/homebrew/bin/mkdssp",
+  "timesteps": [
+    1000,
+    800,
+    600,
+    400,
+    200,
+    100,
+    50,
+    25,
+    10,
+    1
+  ],
+  "repr_types": [
+    "single_final"
+  ],
+  "skipped_count": 11,
+  "oom_events": 0
+}

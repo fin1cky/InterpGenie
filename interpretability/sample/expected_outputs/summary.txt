@@ -1,0 +1,15 @@
+Per-protein t-half summary
+
+Contact probe timesteps found: [1000, 800]
+SS probe timesteps found: [1000, 800]
+
+Median contact t-half across proteins: 900.000
+Median SS t-half across proteins: 900.000
+Median difference (SS - contact): 0.000
+Proteins where SS_thalf > contact_thalf (SS leads): 0
+Proteins where contact_thalf > SS_thalf (contacts lead): 0
+
+Spearman correlations using contact_thalf:
+  length: rho=nan, p=nan
+  contact density: rho=nan, p=nan
+  ss_class code (all-alpha=0, alpha-beta=1, all-beta=2): rho=nan, p=nan

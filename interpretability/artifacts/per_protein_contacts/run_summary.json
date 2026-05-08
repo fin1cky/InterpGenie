@@ -1,0 +1,44 @@
+{
+  "device": "mps",
+  "gate_pass": true,
+  "ordering_ok": true,
+  "extensions_ran": true,
+  "gate": [
+    {
+      "repr_type": "pair_post_transform",
+      "observed_test_auprc": 0.7385282714678517,
+      "gate_low": 0.65,
+      "gate_high": 0.8,
+      "within_range": true,
+      "ordering_ok": true
+    },
+    {
+      "repr_type": "pair_pre_transform",
+      "observed_test_auprc": 0.2754958705805996,
+      "gate_low": 0.2,
+      "gate_high": 0.35,
+      "within_range": true,
+      "ordering_ok": true
+    }
+  ],
+  "trained_models": [
+    {
+      "repr_type": "pair_post_transform",
+      "timestep": 600
+    },
+    {
+      "repr_type": "pair_post_transform",
+      "timestep": 800
+    },
+    {
+      "repr_type": "pair_post_transform",
+      "timestep": 1000
+    },
+    {
+      "repr_type": "pair_pre_transform",
+      "timestep": 800
+    }
+  ],
+  "per_protein_rows": 300,
+  "min_contacts_threshold": 50
+}

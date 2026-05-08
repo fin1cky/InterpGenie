@@ -1,0 +1,54 @@
+{
+  "contact_probe_dirs": [
+    "handoff_outputs/per_protein_contacts/probes",
+    "colab_probe_outputs/contact_dense",
+    "handoff_outputs/contact_missing_checkpoints"
+  ],
+  "ss_probe_dirs": [
+    "handoff_outputs/probes_ss",
+    "colab_probe_outputs/probes_ss_dense"
+  ],
+  "repr_roots": [
+    "<base_representation_archive>/outputs/interp/representations",
+    "<dense_representations_root>/*/representations"
+  ],
+  "contact_timesteps": [
+    1000,
+    975,
+    950,
+    925,
+    900,
+    875,
+    850,
+    825,
+    800,
+    600,
+    400,
+    200,
+    100,
+    50,
+    25,
+    10,
+    1
+  ],
+  "ss_timesteps": [
+    1000,
+    975,
+    950,
+    925,
+    900,
+    875,
+    850,
+    825,
+    800,
+    600,
+    400,
+    200,
+    100,
+    50,
+    25,
+    10,
+    1
+  ],
+  "duplicate_repr_keys": {}
+}
