@@ -10,7 +10,7 @@ The package includes:
 - a tiny 9-protein smoke-test bundle in `sample/`
 - lightweight packaging and asset notes in `docs/`
 
-Large tensors and other heavyweight assets are intentionally kept out of this staged package. Replace the placeholder links in `docs/external_assets.md` and `ROOT_README.md` before publishing.
+Large tensors and other heavyweight assets are intentionally kept out of this staged package. Replace the placeholder links in `docs/external_assets.md` and the repo-level `README.md` before final submission.
 
 The full locally generated dataset from development is intentionally not part of this staged public package. The only committed data payload is the small reproducibility bundle under `sample/`.
 
@@ -19,7 +19,6 @@ The full locally generated dataset from development is intentionally not part of
 ```text
 interpretability/
   README.md
-  ROOT_README.md
   scripts/
   notebooks/
   artifacts/
@@ -174,5 +173,5 @@ There is a fuller directory-by-directory summary in `artifacts/README.md`.
 ## Packaging notes
 
 - This staging folder is designed to be copied into a future public repo.
-- The current root README for Genie is intentionally not modified here.
-- `ROOT_README.md` is a draft for the future public repo root.
+- The repo-level `README.md` is now the public-facing hybrid README for `InterpGenie`.
+- The remaining placeholder values to replace before final submission are the external asset links documented in `docs/external_assets.md`.

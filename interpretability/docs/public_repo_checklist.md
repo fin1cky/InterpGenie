@@ -14,7 +14,7 @@ Copy these from the current Genie workspace:
 
 Then add:
 
-- `README.md` copied from `interpretability/ROOT_README.md`
+- the repo-level `README.md`
 - the entire `interpretability/` folder
 
 ## Intentionally exclude from the future public repo
