@@ -10,8 +10,6 @@ The package includes:
 - a tiny 9-protein smoke-test bundle in `sample/`
 - lightweight packaging and asset notes in `docs/`
 
-Large tensors and other heavyweight assets are intentionally kept out of this staged package. Replace the placeholder links in `docs/external_assets.md` and the repo-level `README.md` before final submission.
-
 The full locally generated dataset from development is intentionally not part of this staged public package. The only committed data payload is the small reproducibility bundle under `sample/`.
 
 ## Folder map
