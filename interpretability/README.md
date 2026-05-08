@@ -103,7 +103,7 @@ Core libraries used across the interpretability scripts:
 
 Optional extras:
 
-- `mkdssp` or another working DSSP installation is needed only for `scripts/interp_train_ss8_probes.py`; it was not present in the recorded cluster environment above
+- `mkdssp` or another working DSSP installation is needed only for `scripts/interp_train_ss8_probes.py`; this project was run with `mkdssp 4.5.8`
 - a CUDA-capable GPU is strongly recommended for dense extraction; most analysis and probe-inference scripts can run on CPU or Apple `mps`
 
 For the course report and the public repo, it is more useful to document the package-level environment like this than to include a private absolute cluster conda path.
