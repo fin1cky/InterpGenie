@@ -59,8 +59,6 @@ For full reproduction, download the external assets described in:
 
 ## External assets
 
-Replace these placeholders before publishing:
-
 - full representation archive: https://drive.google.com/file/d/18RSiYG_ArG0tspL6kKy5GH3-ykj7Kio7/view?usp=sharing
 - dense 975..825 representations: https://drive.google.com/drive/folders/17xDzx-TVg0US_mAz3_QNnggd6QH5jwjX?usp=sharing
 
