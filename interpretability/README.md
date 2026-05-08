@@ -167,9 +167,3 @@ The most presentation-relevant outputs are:
 - `artifacts/dense_merged/figures/`: compact figure exports used in the final story
 
 There is a fuller directory-by-directory summary in `artifacts/README.md`.
-
-## Packaging notes
-
-- This staging folder is designed to be copied into a future public repo.
-- The repo-level `README.md` is now the public-facing hybrid README for `InterpGenie`.
-- The remaining placeholder values to replace before final submission are the external asset links documented in `docs/external_assets.md`.
